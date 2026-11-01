@@ -1,4 +1,4 @@
-# Unsplash (unsplash)
+# Unsplash
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,66 +66,181 @@
 
 Unsplash is a platform providing the world's largest collection of high-quality, freely usable photographs. The Unsplash API gives developers programmatic access to search, browse, and retrieve photos, collections, topics, and user profiles. Photos are provided under the Unsplash License. Authentication uses Client-ID for public access or OAuth 2.0 for user-delegated operations.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/unsplash/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/unsplash/refs/heads/main/apis.yml)
+**Areas:** Photos · Image · Photography · Stock Photos · Creative · Open Source · Media
 
-## Scope
+## Unsplash on APIs.io
 
-- **Type:** Index
+Everything profiled for Unsplash is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unsplash/](https://apis.io/providers/unsplash/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (7)
 
-- Photos
-- Images
-- Photography
-- Stock Photos
-- Creative
-- Open Source
-- Media
+- [Unsplash Collections API](https://apis.io/apis/unsplash/unsplash-collections-api/) — Photo collection management
+- [Unsplash Current User API](https://apis.io/apis/unsplash/unsplash-current-user-api/) — Authenticated user operations
+- [Unsplash Photos API](https://apis.io/apis/unsplash/unsplash-photos-api/) — Photo browsing and management operations
+- [Unsplash Search API](https://apis.io/apis/unsplash/unsplash-search-api/) — Search photos, collections, and users
+- [Unsplash Stats API](https://apis.io/apis/unsplash/unsplash-stats-api/) — Platform statistics
+- [Unsplash Topics API](https://apis.io/apis/unsplash/unsplash-topics-api/) — Editorial topic operations
+- [Unsplash Users API](https://apis.io/apis/unsplash/unsplash-users-api/) — User profile operations
 
-## Timestamps
+### Published properties
 
-- **Created:** 2024-11-13
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### MCP servers (1)
 
-### Unsplash API
+Model Context Protocol servers that expose the API to agents.
 
-REST API providing access to Unsplash's full photo library with endpoints for photo search, random photos, editorial feed browsing, photo detail and statistics, collection management, topic browsing, and user profiles. Returns JSON responses with multiple photo size URLs (raw, full, regular, small, thumb) via imgix CDN. Rate limit: 50 req/hr (demo), 1000 req/hr (production). Download tracking via /photos/{id}/download is required per Unsplash API guidelines.
+- [unsplash](https://apis.io/servers/unsplash/unsplash/)
 
-- **Human URL:** [https://unsplash.com/developers](https://unsplash.com/developers)
-- **Base URL:** `https://api.unsplash.com`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- Photos
-- Search
-- Collections
-- Topics
-- Statistics
+- [Unsplash Agentic Access](https://apis.io/agentic-access/unsplash/unsplash-agentic-access/)
 
-#### Properties
+#### JSON Schema (1)
 
-- [Documentation](https://unsplash.com/documentation)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/unsplash/refs/heads/main/openapi/unsplash-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Spectral Rules](https://raw.githubusercontent.com/api-evangelist/unsplash/refs/heads/main/rules/unsplash-rules.yml)
-- [JSON Schema](https://raw.githubusercontent.com/api-evangelist/unsplash/refs/heads/main/json-schema/unsplash-photo-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Postman Collection](collections/unsplash.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/unsplash.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+The data models the API reads and writes.
 
-## Common Properties
+- [Unsplash Photo](https://apis.io/schemas/unsplash/unsplash-photo/)
 
-- [LinkedIn](https://www.linkedin.com/company/unsplash)
+#### JSON Structure (1)
+
+Data models expressed in JSON Structure.
+
+- [Unsplash Photo Structure](https://apis.io/json-structure/unsplash/unsplash-photo-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Unsplash Context](https://apis.io/jsonld/unsplash/unsplash-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Unsplash Vocabulary](https://apis.io/vocabularies/unsplash/unsplash-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Unsplash Get Random Photo Example](https://apis.io/examples/unsplash/unsplash-get-random-photo-example/)
+- [Unsplash Search Photos Example](https://apis.io/examples/unsplash/unsplash-search-photos-example/)
+
+#### Collections (8)
+
+Postman and Open Collection request collections.
+
+- [Unsplash API](https://apis.io/collections/unsplash/open-unsplash/)
+- [Unsplash Collections API](https://apis.io/collections/unsplash/open-unsplash-collections-api/)
+- [Unsplash Collections Current User API](https://apis.io/collections/unsplash/open-unsplash-current-user-api/)
+- [Unsplash Collections Photos API](https://apis.io/collections/unsplash/open-unsplash-photos-api/)
+- [Unsplash Collections Search API](https://apis.io/collections/unsplash/open-unsplash-search-api/)
+- [Unsplash Collections Stats API](https://apis.io/collections/unsplash/open-unsplash-stats-api/)
+- [Unsplash Collections Topics API](https://apis.io/collections/unsplash/open-unsplash-topics-api/)
+- [Unsplash Collections Users API](https://apis.io/collections/unsplash/open-unsplash-users-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Unsplash — jsonschema rules](https://apis.io/rules/unsplash/unsplash-jsonschema-spectral-rules/)
+- [Unsplash API Rules](https://apis.io/rules/unsplash/unsplash-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Unsplash Authentication](https://apis.io/security/unsplash/unsplash-authentication/)
+- [Unsplash Domain Security](https://apis.io/security/unsplash/unsplash-domain-security/)
+- [Unsplash Vulnerability Disclosure](https://apis.io/security/unsplash/unsplash-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Unsplash Scopes](https://apis.io/scopes/unsplash/unsplash-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Unsplash Plans Pricing](https://apis.io/plans/unsplash/unsplash-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Unsplash Rate Limits](https://apis.io/rate-limits/unsplash/unsplash-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Unsplash Finops](https://apis.io/finops/unsplash/unsplash-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://unsplash.com)
 - [Documentation](https://unsplash.com/documentation)
-- [Developers](https://unsplash.com/developers)
-- [Guidelines](https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines)
-- [Git Hub](https://github.com/unsplash)
 - [Changelog](https://unsplash.com/documentation/changelog)
-- [Vocabulary](https://raw.githubusercontent.com/api-evangelist/unsplash/refs/heads/main/vocabulary/unsplash-vocabulary.yml)
-- [J S O N L D Context](https://raw.githubusercontent.com/api-evangelist/unsplash/refs/heads/main/json-ld/unsplash-context.jsonld)
+- [Blog](https://unsplash.com/blog/rss/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 40.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 68.3 |
+| Contract quality | 65.9 |
+| Contract governance | 27.3 |
+| Operational transparency | 39.5 |
+| Developer ergonomics | 25.0 |
+| Access clarity | 7.9 |
+
+**Agent readiness 44.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 32.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/unsplash/](https://apis.io/providers/unsplash/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Unsplash: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/unsplash/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
