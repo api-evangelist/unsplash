@@ -142,6 +142,18 @@ Postman and Open Collection request collections.
 - [Unsplash Collections Topics API](https://apis.io/collections/unsplash/open-unsplash-topics-api/)
 - [Unsplash Collections Users API](https://apis.io/collections/unsplash/open-unsplash-users-api/)
 
+#### Overlays (7)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Unsplash Collections Api Phrasing Overlay](https://apis.io/overlays/unsplash/unsplash-collections-api-phrasing-overlay/)
+- [Unsplash Current User Api Phrasing Overlay](https://apis.io/overlays/unsplash/unsplash-current-user-api-phrasing-overlay/)
+- [Unsplash Photos Api Phrasing Overlay](https://apis.io/overlays/unsplash/unsplash-photos-api-phrasing-overlay/)
+- [Unsplash Search Api Phrasing Overlay](https://apis.io/overlays/unsplash/unsplash-search-api-phrasing-overlay/)
+- [Unsplash Stats Api Phrasing Overlay](https://apis.io/overlays/unsplash/unsplash-stats-api-phrasing-overlay/)
+- [Unsplash Topics Api Phrasing Overlay](https://apis.io/overlays/unsplash/unsplash-topics-api-phrasing-overlay/)
+- [Unsplash Users Api Phrasing Overlay](https://apis.io/overlays/unsplash/unsplash-users-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -192,18 +204,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 40.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 65.9 |
+| Contract quality | 71.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 39.5 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 44.1** — agent-ready (gated down from agent-native)
+**Agent readiness 52.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -213,7 +225,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -224,10 +236,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.4** — Horizontal (data, software, accessibility, platform)
 
